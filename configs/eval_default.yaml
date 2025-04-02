@@ -1,0 +1,25 @@
+# OmniVoice-Bench default evaluation config
+
+data:
+  data_dir: ./data
+  split: test
+  audio_grounded_only: true
+
+evaluation:
+  tasks:
+    - speech_understanding
+    - audio_reasoning
+    - voice_grounding
+    - emotion_recognition
+    - speaker_analysis
+  batch_size: 1
+  max_samples: null  # null = use all
+
+output:
+  output_dir: ./results
+  save_predictions: true
+  generate_report: true
+
+logging:
+  level: INFO
+  file: null

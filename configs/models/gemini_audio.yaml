@@ -1,0 +1,5 @@
+model:
+  type: gemini_audio
+  model_name: gemini-1.5-pro
+  # api_key: set GOOGLE_API_KEY env var
+  max_retries: 3
