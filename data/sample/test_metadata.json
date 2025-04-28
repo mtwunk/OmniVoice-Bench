@@ -1,0 +1,35 @@
+[
+  {
+    "id": "su_001",
+    "task": "speech_understanding",
+    "category": "transcript_qa",
+    "audio_file": "su_001.wav",
+    "question": "What topic is the speaker discussing?",
+    "choices": ["Climate change", "Stock market", "Sports results", "Cooking recipes"],
+    "answer": "A",
+    "audio_grounded": true,
+    "metadata": {"language": "en", "duration": 8.5}
+  },
+  {
+    "id": "ar_001",
+    "task": "audio_reasoning",
+    "category": "causal",
+    "audio_file": "ar_001.wav",
+    "question": "Why does the speaker's tone change in the second half of the audio?",
+    "choices": ["They received bad news", "They are asking a question", "They are telling a joke", "They are reading a script"],
+    "answer": "C",
+    "audio_grounded": true,
+    "metadata": {"reasoning_type": "causal", "duration": 12.3}
+  },
+  {
+    "id": "vg_001",
+    "task": "voice_grounding",
+    "category": "emotion",
+    "audio_file": "vg_001.wav",
+    "question": "What emotion is the speaker expressing?",
+    "choices": ["Happy", "Sad", "Angry", "Neutral"],
+    "answer": "A",
+    "audio_grounded": true,
+    "metadata": {"duration": 5.1}
+  }
+]
