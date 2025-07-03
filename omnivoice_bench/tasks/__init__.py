@@ -1,0 +1,3 @@
+from omnivoice_bench.tasks.speech_understanding import SpeechUnderstandingTask
+from omnivoice_bench.tasks.audio_reasoning import AudioReasoningTask
+from omnivoice_bench.tasks.voice_grounding import VoiceGroundingTask
