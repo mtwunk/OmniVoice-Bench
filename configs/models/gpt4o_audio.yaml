@@ -1,0 +1,5 @@
+model:
+  type: openai_audio
+  model_name: gpt-4o-audio-preview
+  # api_key: set OPENAI_API_KEY env var
+  max_retries: 3
