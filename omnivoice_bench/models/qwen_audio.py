@@ -23,7 +23,7 @@ class QwenAudioModel(BaseModel):
         model_path: str = "Qwen/Qwen2-Audio-7B-Instruct",
         device: str = "auto",
         torch_dtype: str = "auto",
-        max_new_tokens: int = 256,
+        max_new_tokens: int = 512,
         **kwargs,
     ):
         super().__init__("qwen_audio", **kwargs)
